@@ -12,7 +12,7 @@ body{
 /* Menu */
 header{
     background-color: red;
-    height: 10vh;
+    height: 20vh;
     display: flex;
     margin-bottom: 4%;
 }
@@ -124,11 +124,6 @@ img{
     font-size: 16px;
 }
 
-/* Roda pe */
-.footer{
-    background-color: red;
-    height: 10vh;
-}
 .roda{
     margin-top: 10px;
     font-size: 20px;
@@ -195,4 +190,68 @@ strong{
 .second{
     position: relative;
     left: -3%;
+}
+footer {
+    background-color: red;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+
+.conteudo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.principal {
+    flex: 2 1 300px;
+    min-width: 250px;
+}
+
+.principal .roda {
+    font-size: clamp(14px, 2vw, 16px);
+    line-height: 1.6;
+    color: rgba(255,255,255,0.8);
+}
+
+
+.link ul, .contact ol {
+    padding: 0;
+    margin: 0;
+}
+
+.link ol li, .contact ol li {
+    list-style: none;
+    padding: 8px 0;
+    color: aliceblue;
+    transition: color 0.3s;
+    cursor: pointer;
+}
+
+.link ol li:hover, .contact ol li:hover {
+    color: rgba(255, 255, 0, 0.8);
+}
+
+.ultimato {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    color: rgba(255,255,255,0.6);
+    font-size: clamp(12px, 2vw, 15px);
+}
+.ultimato .roda{
+    font-size: 16px;
+}
+
+.ultimato div {
+    flex: 1 1 auto;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.ultimato div:hover {
+    color: white;
 }
