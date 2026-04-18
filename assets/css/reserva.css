@@ -1,0 +1,270 @@
+/* Medida do corpo */
+*{
+    margin: auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    background-color: whitesmoke;
+}
+
+/* Menu */
+header{
+    background-color: red;
+    height: 10vh;
+    display: flex;
+    margin-bottom: 4%;
+}
+ul{
+    display: flex;
+}
+ul li{
+    list-style: none;
+    padding: 23px;
+    font-size: 19px;
+}
+
+a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+}
+h1{
+    color: whitesmoke;
+    font-size: 45px;
+}
+h2{
+    font-size: 30px;
+}
+span{
+    color: lightslategray;
+}
+
+/* Parte do about */
+.biggest{
+    width: 100%;
+    display: flex;
+    margin: 100;
+}
+.first{
+    width: 70%;
+    margin-left: 5%;
+}
+.second{
+    width: 30%;
+}
+h2{
+    color: red;
+}
+p{
+    font-size: 20px;
+}
+.imagem{
+    border-radius: 50%;
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    position: relative;
+    left: 5%;
+}
+
+.subtitle{
+    text-align: center;
+    margin-bottom: 5%;
+}
+
+
+/* Cardilandia kkk */
+.container {
+    display:flex;
+    justify-content: space-between;
+    gap: 10px;
+    width: 90%;
+}
+.card {
+    width: 30%; 
+}
+
+img{
+	border-radius: 8px;
+	object-fit: cover;
+}
+
+.image {	
+    border: 1px solid #ddd; 
+    border-radius: 8px;
+    padding: 27px;
+    background-color: #fff;
+}
+
+.image img {
+    width: 96%;
+    object-fit: cover; 
+    border-radius: 5px;
+    position: relative;
+    left: 3%;
+}
+
+.content {
+    padding-top: 20px;
+    text-align: center;
+}
+
+.content h3 {
+    font-size: 18px;
+	margin-bottom: 10px;
+}
+
+.content{
+    font-size: 15px;
+    color: #555;
+}
+.content p{
+    font-size: 16px;
+}
+
+/* Formulario da reserva */
+form{
+    margin-top: 3%;
+    background-color: rgba(245, 245, 245, 0.377);
+    padding: 2em;
+    border-radius: 10px;
+    width: 97%;
+    height: 75vh;
+    max-width: 790px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.164); 
+    margin-bottom: 7%;  
+}
+form input,form select{
+    width: 48%;
+    padding: 15px;
+    border: 1px solid #cccccc57;
+    border-radius: 5px;
+    outline: none;
+    margin-bottom: 3%;
+}
+form button{
+    width: 100%;
+    padding: 10px;
+    background-color: red;
+    border-radius: 8px;
+    border: none;
+    height: 7vh;
+}
+.double{
+    display: flex;
+}
+h3{
+    font-size: 34px;
+    text-align: center;
+    color: red;
+    margin-bottom: 3%;
+}
+strong{
+    color: #fff;
+    font-size: 17px;
+}
+.thename{
+    position: relative;
+    right: 14%;
+}
+.triplo{
+   display: flex;
+}
+.thefirst{
+    position: relative;
+    right: 21%;
+}
+.secundario{
+    position: relative;
+    right: 21%;
+} 
+.second{
+    position: relative;
+    left: -3%;
+}
+
+/* Roda pe */
+button{
+  width: 101%;
+  height: 34px;
+  background-color: red;
+  color: #fff;
+  border-color: white;
+  padding: 5px;
+  border-radius: 9px;
+}
+.imagem{
+    border-radius: 50%;
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    position: relative;
+    left: 5%;
+}
+
+footer {
+    background-color: red;
+    padding: 10px 20px;
+    margin-top: 50px;
+}
+
+.conteudo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.principal {
+    flex: 2 1 300px;
+    min-width: 200px;
+}
+
+.principal .roda {
+    font-size: clamp(14px, 2vw, 16px);
+    line-height: 1.6;
+    color: rgba(255,255,255,0.8);
+}
+
+
+.link ul, .contact ol {
+    padding: 0;
+    margin: 0;
+}
+
+.link ol li, .contact ol li {
+    list-style: none;
+    padding: 8px 0;
+    color: aliceblue;
+    transition: color 0.3s;
+    cursor: pointer;
+}
+
+.link ol li:hover, .contact ol li:hover {
+    color: rgba(255, 255, 0, 0.8);
+}
+
+.ultimato {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    color: rgba(255,255,255,0.6);
+    font-size: clamp(12px, 2vw, 15px);
+}
+.ultimato .roda{
+    font-size: 16px;
+}
+
+.ultimato div {
+    flex: 1 1 auto;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.ultimato div:hover {
+    color: white;
+}
