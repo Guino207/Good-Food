@@ -60,14 +60,6 @@ h2{
 p{
     font-size: 20px;
 }
-.imagem{
-    border-radius: 50%;
-    width: 320px;
-    height: 320px;
-    object-fit: cover;
-    position: relative;
-    left: 5%;
-}
 
 .subtitle{
     text-align: center;
@@ -191,10 +183,20 @@ strong{
     position: relative;
     left: -3%;
 }
+
+/* Footer */
 footer {
     background-color: red;
-    padding: 40px 20px;
+    padding: 10px 20px;
     margin-top: 50px;
+}
+.imagem{
+    border-radius: 50%;
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    position: relative;
+    left: 5%;
 }
 
 .conteudo {
@@ -205,7 +207,7 @@ footer {
 
 .principal {
     flex: 2 1 300px;
-    min-width: 250px;
+    min-width: 200px;
 }
 
 .principal .roda {

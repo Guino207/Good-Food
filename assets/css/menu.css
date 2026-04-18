@@ -1,0 +1,217 @@
+/* Medida do corpo */
+*{
+    margin: auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    background-color: whitesmoke;
+}
+
+/* Menu */
+header{
+    background-color: red;
+    height: 20vh;
+    display: flex;
+    margin-bottom: 4%;
+}
+h4{
+  color: red;
+  text-align: center;
+  font-size: 32px;
+}
+ul{
+    display: flex;
+}
+ul li{
+    list-style: none;
+    padding: 23px;
+    font-size: 19px;
+}
+
+a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+}
+h1{
+    color: whitesmoke;
+    font-size: 45px;
+}
+h2{
+    font-size: 30px;
+}
+span{
+    color: lightslategray;
+}
+
+/* Parte do card */
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:var(--gap);
+      align-items:start;
+    }
+
+   
+    .card{
+      background:var(--card);
+      border-radius: 23px;
+      box-shadow:var(--shadow);
+      overflow:hidden;
+      display:flex;
+      flex-direction:column;
+      transition:transform .28s cubic-bezier(.2,.9,.3,1), box-shadow .28s;
+      border:1px solid rgba(15,23,42,0.04);
+      min-height:350px;
+    }
+    .card:focus-within, .card:hover{
+      transform:translateY(-6px) scale(1.01);
+      box-shadow:0 12px 30px rgba(20,20,50,0.12);
+    }
+
+    .card-media{
+      width:100%;
+      aspect-ratio:16/9;
+      background-size:cover;
+      background-position:center;
+      flex-shrink:0;
+    }
+
+    .card-body{
+      padding:1rem;
+      display:flex;
+      flex-direction:column;
+      gap:0.75rem;
+      flex:1 1 auto;
+    }
+
+    .card-title{
+      font-size:1.05rem;
+      margin:0;
+      line-height:1.25;
+    }
+    .card-desc{
+      margin:0;color:var(--muted);font-size:0.95rem;flex:1 1 auto
+    }
+
+    .badge{
+      background:rgba(55,81,255,0.08);
+      color:var(--accent);
+      padding:0.35rem 0.6rem;
+      border-radius:999px;
+      font-weight:600;font-size:0.82rem;
+    }
+
+    .actions{
+      display:flex;gap:0.5rem;align-items:center;
+    }
+    .btn{
+        width: 100%;
+        background-color: red;
+    }
+    .btn:focus{
+      outline:2px solid rgba(55,81,255,0.14);
+      outline-offset:2px
+    }
+
+    .card-footer{
+      padding:0.9rem 1rem;
+      border-top:1px solid rgba(15,23,42,0.03);
+      font-size:0.87rem;
+      color:var(--muted);display:flex;
+      justify-content:space-between;
+      gap:0.5rem;
+      align-items:center
+    }
+
+    @media (max-width:520px){
+      body{padding:1rem}
+      header h1{font-size:1rem}
+    }
+
+/* Roda pe */
+button{
+  width: 101%;
+  height: 34px;
+  background-color: red;
+  color: #fff;
+  border-color: white;
+  padding: 5px;
+  border-radius: 9px;
+}
+.imagem{
+    border-radius: 50%;
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    position: relative;
+    left: 5%;
+}
+
+footer {
+    background-color: red;
+    padding: 10px 20px;
+    margin-top: 50px;
+}
+
+.conteudo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.principal {
+    flex: 2 1 300px;
+    min-width: 200px;
+}
+
+.principal .roda {
+    font-size: clamp(14px, 2vw, 16px);
+    line-height: 1.6;
+    color: rgba(255,255,255,0.8);
+}
+
+
+.link ul, .contact ol {
+    padding: 0;
+    margin: 0;
+}
+
+.link ol li, .contact ol li {
+    list-style: none;
+    padding: 8px 0;
+    color: aliceblue;
+    transition: color 0.3s;
+    cursor: pointer;
+}
+
+.link ol li:hover, .contact ol li:hover {
+    color: rgba(255, 255, 0, 0.8);
+}
+
+.ultimato {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    color: rgba(255,255,255,0.6);
+    font-size: clamp(12px, 2vw, 15px);
+}
+.ultimato .roda{
+    font-size: 16px;
+}
+
+.ultimato div {
+    flex: 1 1 auto;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.ultimato div:hover {
+    color: white;
+}
