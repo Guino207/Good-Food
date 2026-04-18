@@ -1,0 +1,81 @@
+/* Medida do corpo */
+*{
+    margin: auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    background-color: white;
+}
+
+/* Menu */
+header{
+    background-color: red;
+    height: 10vh;
+    display: flex;
+    margin-bottom: 4%;
+}
+ul{
+    display: flex;
+}
+ul li{
+    list-style: none;
+    padding: 23px;
+    font-size: 19px;
+}
+
+a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+}
+h1{
+    color: whitesmoke;
+    font-size: 45px;
+}
+h2{
+    font-size: 30px;
+}
+span{
+    color: lightslategray;
+}
+
+/* Formulario para o admin acessar reserva */
+form{
+    margin-top: 3%;
+    background-color: rgba(245, 245, 245, 0.158);
+    padding: 2em;
+    width: 28%;
+    height: 63vh;
+    max-width: 550px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.322); 
+    margin-bottom: 7%;  
+    border-radius: 18px;
+}
+form input{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc57;
+    border-radius: 7px;
+    outline: none;
+    margin-bottom: 3%;
+}
+form button{
+    width: 100%;
+    padding: 10px;
+    background-color: red;
+    border-radius: 8px;
+    border: none;
+    color: #fff;
+}
+h2{
+    text-align: center;
+    color: red;
+    margin-bottom: 2%;
+}
+p{
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 12%;
+}
